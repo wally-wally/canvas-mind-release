@@ -57,9 +57,9 @@
       결정 사항과 체크리스트를 기록하고, 긴 문서도 미리보기를 스크롤하며 읽습니다.
     </td>
     <td width="50%" valign="top">
-      <strong>🧭 미니맵으로 보드 탐색하기</strong><br />
-      <a href="assets/screenshots/canvas-navigation.png"><img src="assets/screenshots/canvas-navigation.png" width="100%" alt="캔버스 전체와 현재 위치를 미니맵으로 확인하는 화면" /></a><br />
-      미니맵으로 넓은 보드의 원하는 위치로 이동하고, 자주 보는 화면을 북마크로 남깁니다.
+      <strong>🗒️ 스티커 메모를 주제별로 정리하기</strong><br />
+      <a href="assets/screenshots/sticky-note-summary.png"><img src="assets/screenshots/sticky-note-summary.png" width="100%" alt="캔버스에서 선택한 스티커 메모와 AI가 주제별로 묶은 요약을 함께 확인하는 화면" /></a><br />
+      아이디어를 한 장씩 붙이고, 선택한 메모를 AI로 요약한 뒤 원본 메모로 이동합니다.
     </td>
   </tr>
 </table>
@@ -69,14 +69,14 @@
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <strong>✨ AI와 함께 초안 다듬기</strong><br />
-      <a href="assets/screenshots/ai-workspace.png"><img src="assets/screenshots/ai-workspace.png" width="100%" alt="예시 쇼핑몰의 주문 흐름을 AI 대화로 만들고 확인하는 화면" /></a><br />
-      원하는 내용을 말로 요청하고, 결과를 확인한 뒤 보드에 적용합니다.
+      <strong>🔎 AI 답변의 출처 확인하기</strong><br />
+      <a href="assets/screenshots/ai-search-files.png"><img src="assets/screenshots/ai-search-files.png" width="100%" alt="공개 웹 검색 결과와 출처 번호, Markdown·TXT 파일 버튼이 보이는 AI 작업 패널" /></a><br />
+      답변에 인용된 자료를 열어 확인하고, 정리한 내용을 Markdown이나 TXT로 저장합니다.
     </td>
     <td width="50%" valign="top">
       <strong>👀 AI 수정안 미리보기</strong><br />
-      <a href="assets/screenshots/ai-preview.png"><img src="assets/screenshots/ai-preview.png" width="100%" alt="AI가 제안한 보드 수정안을 확대해 확인하는 미리보기 화면" /></a><br />
-      AI의 제안을 크게 살펴보고, 보드에 적용하기 전에 내용을 검토합니다.
+      <a href="assets/screenshots/ai-draft-preview.png"><img src="assets/screenshots/ai-draft-preview.png" width="100%" alt="AI가 제안한 서비스 출시 점검 보드의 수정안을 크게 여는 미리보기 화면" /></a><br />
+      제안을 크게 열어 내용을 검토하고, 보드에 적용하거나 PNG·SVG로 저장합니다.
     </td>
   </tr>
   <tr>
@@ -110,14 +110,14 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <strong>💬 위치별 댓글로 의견 나누기</strong><br />
-      <a href="assets/screenshots/board-comments.png"><img src="assets/screenshots/board-comments.png" width="100%" alt="캔버스의 댓글 대화에서 답글·리액션·해결을 확인하는 화면" /></a><br />
-      그림의 같은 지점을 보며 답글과 이모지 반응으로 의견을 나누고, 해결한 대화를 정리합니다.
+      <strong>🔑 온라인 공유 보드에 암호 걸기</strong><br />
+      <a href="assets/screenshots/online-share-password.png"><img src="assets/screenshots/online-share-password.png" width="100%" alt="온라인 공유 보드의 암호 입력란과 잠금 해제 버튼이 보이는 화면" /></a><br />
+      공유 링크에 암호를 추가하고, 공유받은 사람이 암호를 입력한 뒤 보드를 열도록 설정합니다.
     </td>
     <td width="50%" valign="top">
-      <strong>🗳️ 로컬 공유방에서 투표하기</strong><br />
-      <a href="assets/screenshots/desktop-polls.png"><img src="assets/screenshots/desktop-polls.png" width="100%" alt="로컬 공유방에서 선택지별 득표 결과와 남은 시간을 확인하는 화면" /></a><br />
-      같은 네트워크의 공유방에서 기명·익명 투표로 의견을 모으고 결과를 확인합니다.
+      <strong>🗳️ 온라인 공유 보드에서 투표하기</strong><br />
+      <a href="assets/screenshots/online-poll-results.png"><img src="assets/screenshots/online-poll-results.png" width="100%" alt="온라인 공유 보드의 익명 투표에서 참여 인원과 선택지별 득표를 확인하는 화면" /></a><br />
+      지정한 사용자와 기명·익명 투표로 의견을 모으고 선택지별 결과를 확인합니다.
     </td>
   </tr>
 </table>
@@ -151,7 +151,7 @@
   </tr>
 </table>
 
-### 알림과 앱 보호
+### 알림과 데스크톱 설정
 
 <table width="100%">
   <tr>
@@ -168,14 +168,14 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <strong>⚙️ 받을 알림 선택하기</strong><br />
-      <a href="assets/screenshots/notification-settings.png"><img src="assets/screenshots/notification-settings.png" width="100%" alt="댓글·공유·휴지통 관련 알림의 수신 여부를 선택하는 설정 화면" /></a><br />
-      댓글·공유·휴지통 소식 중 받을 알림을 선택합니다. 수신 설정은 같은 온라인 계정의 기기에 적용됩니다.
+      <strong>📨 보드 알림을 메신저로 보내기</strong><br />
+      <a href="assets/screenshots/webhook-notifications.png"><img src="assets/screenshots/webhook-notifications.png" width="100%" alt="Slack 연동과 전송 이력 버튼이 보이는 웹훅 알림 설정 화면" /></a><br />
+      내 보드의 댓글·공유·투표 소식을 웹훅으로 받고 전송 이력을 확인합니다.
     </td>
     <td width="50%" valign="top">
-      <strong>🛡️ 자동 잠금과 해제 방식 설정하기</strong><br />
-      <a href="assets/screenshots/desktop-lock-settings.png"><img src="assets/screenshots/desktop-lock-settings.png" width="100%" alt="유휴 시간·발표 예외·PC 잠금 연동·OS 인증을 정하는 데스크톱 앱 잠금 설정" /></a><br />
-      자동 잠금 시간과 발표 중 예외, PC 잠금·잠자기 연동을 정하고 버튼 또는 OS 인증으로 해제합니다.
+      <strong>⬆️ 새 버전의 변경 사항 확인하기</strong><br />
+      <a href="assets/screenshots/desktop-update-notice.png"><img src="assets/screenshots/desktop-update-notice.png" width="100%" alt="새 버전의 주요 변경 사항과 지금 업데이트 버튼이 보이는 데스크톱 알림" /></a><br />
+      데스크톱 앱에서 새 버전의 변경 사항을 읽고 업데이트를 시작합니다.
     </td>
   </tr>
 </table>
@@ -191,15 +191,17 @@
 | 🗂️ **보드 정리**       | 카드·목록 보기, 제목·내용 검색, 태그, 즐겨찾기로 여러 작업을 관리합니다. 온라인에서 삭제한 보드는 휴지통에서 30일 안에 복구할 수 있습니다.  |
 | 🧩 **업무 템플릿**     | 6개 카테고리의 90개 기본 템플릿을 미리 보고 추가합니다. 내 템플릿을 저장하거나 온라인에서 다른 구성원에게 공유할 수도 있습니다.             |
 | 📝 **보드 본문**       | Markdown으로 설명·표·체크리스트·수식·Mermaid를 작성하고 이미지를 첨부합니다. 연속 미리보기와 버전 기록·복원, MD·PDF·HTML 저장을 지원합니다. |
+| 🗒️ **스티커 메모**     | 캔버스에 메모를 붙이고 AI로 선택한 메모를 주제별로 요약합니다. 데스크톱에서는 Windows 스티커 메모나 macOS 스티커를 캔버스와 보드 본문에 가져올 수 있습니다. |
 
 ### AI와 외부 도구 연결
 
 | 기능                       | 할 수 있는 일                                                                                                                          |
 | -------------------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
-| ✨ **AI 작업·이미지 생성** | 자연어로 새 그림이나 기존 보드의 수정을 요청합니다. 초안을 미리 보고 적용하며, 지원되는 AI 연결에서는 이미지도 생성해 보드에 넣습니다. |
+| ✨ **AI 작업·이미지 생성** | 자연어로 보드 생성·수정을 요청합니다. 보드 전체, 프레임, 변경 요소별로 초안을 검토하고 PNG·SVG로 저장합니다. 지원되는 AI 연결에서는 이미지를 생성해 보드에 넣을 수 있습니다. |
+| 🔎 **AI 답변·출처 확인**   | 캔버스와 보드 본문의 인용 위치로 이동하거나 공개 웹 검색 결과를 확인합니다. 답변을 Markdown·TXT로 저장할 수 있습니다. |
 | 🔌 **외부 AI 연결·MCP**    | 외부 AI 에이전트에 온라인 계정의 보드나 이 컴퓨터의 로컬 보드를 연결합니다. 연결마다 읽기·편집 권한과 접근 범위를 정합니다.            |
 
-AI는 선택 기능입니다. 온라인에서는 **기본 제공 AI 또는 개인 API 키**를 선택하고, 데스크톱에서는 설치·로그인한 **Claude CLI·Codex CLI**도 이용할 수 있습니다. 로컬 모드의 앱 내 AI 작업은 CLI 연결을 사용합니다. 기본 제공 AI에는 일간·주간 사용량 제한이 있으며 이미지 생성은 제공량을 더 많이 소모합니다. [AI 작업 안내](https://canvas-mind-docs.vercel.app/guides/07-ai-workspace/)에서 이용 방식을 확인하세요.
+AI는 선택 기능입니다. 온라인에서는 **기본 제공 AI 또는 개인 API 키**를 선택하고, 데스크톱에서는 설치·로그인한 **Claude CLI·Codex CLI**도 이용할 수 있습니다. 로컬 모드의 앱 내 AI 작업은 CLI를 사용하며, 공개 웹 검색을 쓰려면 검색 연결을 별도로 설정합니다. 기본 제공 AI에는 일간·주간 사용량 제한이 있습니다. [AI 작업 안내](https://canvas-mind-docs.vercel.app/guides/07-ai-workspace/) · [데스크톱 AI 안내](https://canvas-mind-docs.vercel.app/guides/18-desktop-ai-cli/)
 
 외부 AI에서 보드를 다루려면 [온라인 MCP](https://canvas-mind-docs.vercel.app/guides/14-mcp-agent-integration/) 또는 [데스크톱 로컬 MCP](https://canvas-mind-docs.vercel.app/guides/25-desktop-local-mcp/)를 설정합니다. 로컬 MCP는 같은 컴퓨터에서만 연결하며, AI 모델의 오프라인 실행을 뜻하지는 않습니다. 외부 AI의 로그인·인터넷 연결·요금은 사용하는 서비스에 따릅니다.
 
@@ -208,7 +210,9 @@ AI는 선택 기능입니다. 온라인에서는 **기본 제공 AI 또는 개�
 | 기능                      | 할 수 있는 일                                                                                                                               |
 | ------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
 | 🤝 **온라인 공동 편집**   | 지정한 사람마다 보기·댓글·편집 권한을 정합니다. 편집 권한을 받은 사람은 같은 캔버스를 수정하고 참여자 목록과 이름표 커서를 확인합니다.      |
+| 🔑 **온라인 공유 암호**   | 지정한 사용자에게 공유할 때나 링크를 가진 사용자에게 공유할 때 암호를 추가할 수 있습니다. 공유받은 사람은 로그인 후 암호를 입력해 보드를 엽니다. |
 | 💬 **위치별 댓글**        | 캔버스 위치·요소에 댓글을 남기고 답글·이모지 반응으로 의견을 나눕니다. 해결한 대화는 정리하고 필요하면 다시 엽니다.                         |
+| 🗳️ **온라인 투표**        | 지정 공유 보드에서 단일·복수 선택, 기명·익명, 결과 공개 시점을 설정합니다. 보기·댓글·편집 권한을 받은 사람 모두 투표할 수 있습니다. |
 | 💻 **데스크톱 로컬 작업** | 내 컴퓨터에 보드를 저장하고 오프라인으로 편집합니다. 같은 네트워크에서 편집을 허용하고 채팅·리액션·투표와 공유 기록 HTML 백업을 활용합니다. |
 
 ### 발표와 파일 활용
@@ -220,12 +224,14 @@ AI는 선택 기능입니다. 온라인에서는 **기본 제공 AI 또는 개�
 | 📦 **파일·문서 내보내기**  | Excalidraw 파일을 가져오고, 캔버스를 PNG·SVG·프레임 ZIP·PDF·HTML로 저장합니다. 본문과 과거 본문 버전도 MD·PDF·HTML로 내보냅니다.              |
 | 🧜 **Mermaid**             | Mermaid 코드를 편집 가능한 캔버스 요소로 삽입하고, 보드 전체·선택 영역을 flowchart 코드로 미리보기·복사·저장합니다.                           |
 
-### 알림과 앱 보호
+### 알림과 데스크톱 설정
 
 | 기능                    | 할 수 있는 일                                                                                                                               |
 | ----------------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
 | 🔔 **알림함·트레이**    | 온라인 공지·댓글·공유 소식을 알림함에서 확인합니다. 데스크톱은 창을 닫아도 트레이에 남고, 읽지 않은 소식을 배지와 시스템 알림으로 알립니다. |
+| 📨 **웹훅 알림**        | 내 온라인 보드의 댓글·공유 변경·투표 알림을 Slack·Discord·Mattermost 또는 HTTPS 수신 서비스로 보냅니다. 설정에서 연결을 테스트하고 전송 이력을 확인합니다. |
 | 🔒 **데스크톱 앱 잠금** | 수동·유휴·PC 잠금 연동을 설정하고, 지원 기기에서는 Touch ID·Windows Hello 등 OS 인증으로 해제합니다.                                        |
+| ⬆️ **데스크톱 앱 업데이트** | 로그인·둘러보기 화면과 작업 중 표시되는 앱 내 알림에서 새 버전의 변경 사항을 확인하고 업데이트합니다. 설치한 버전의 변경 사항은 설정에서 다시 볼 수 있습니다. |
 
 ## 웹과 데스크톱 이용 방식
 
@@ -259,13 +265,17 @@ AI는 선택 기능입니다. 온라인에서는 **기본 제공 AI 또는 개�
 
 macOS 앱은 Apple Developer ID 서명과 공증을 받았습니다. Windows 설치 파일에는 OS 코드 서명이 없어 SmartScreen 경고가 나타날 수 있습니다. 공식 릴리스에서 받은 파일인지 확인한 뒤 **추가 정보 → 실행**으로 진행할 수 있습니다.
 
-설치 후에는 **설정 → 앱 업데이트** 또는 트레이 메뉴의 **업데이트 확인**에서 새 버전을 확인하고 설치합니다. 업데이트 전에 열린 작업을 저장해 주세요. 트레이 메뉴의 **canvas-mind 종료**로 앱을 완전히 끝낼 수 있습니다.
+설치 후에는 **설정 → 앱 업데이트** 또는 트레이 메뉴의 **업데이트 확인**에서 새 버전을 확인합니다. 앱 안에 자동으로 뜬 업데이트 알림에서도 주요 변경 사항을 보고 설치를 시작할 수 있습니다. 다시 시작하기 전에 진행 중인 작업을 저장해 주세요. [데스크톱 업데이트 안내](https://canvas-mind-docs.vercel.app/guides/12-settings-profile/#데스크톱-앱-업데이트)
+
+트레이 메뉴의 **canvas-mind 종료**로 앱을 완전히 끝낼 수 있습니다.
 
 ### 자세한 사용법
 
-[공식 이용 가이드](https://canvas-mind-docs.vercel.app)에서 실제 화면과 함께 사용법을 확인할 수 있습니다.
+[공식 이용 가이드](https://canvas-mind-docs.vercel.app)에서 실제 화면과 함께 사용법을 확인할 수 있습니다. 웹과 데스크톱 온라인에서는 보드 목록의 **이용 가이드**에 사용법을 질문하고 공식 문서의 출처를 열 수 있습니다. 데스크톱 로컬에서는 서비스 메뉴에서 문서 검색을 열 수 있습니다. [앱에서 이용 가이드 열기](https://canvas-mind-docs.vercel.app/guides/22-help-troubleshooting/#8-앱-안에서-이용-가이드-질문하기)
 
-- [온라인 공유·사람별 권한·공동 편집](https://canvas-mind-docs.vercel.app/guides/08-online-sharing/)
+- [스티커 메모·주제별 요약·Windows와 macOS에서 가져오기](https://canvas-mind-docs.vercel.app/guides/04-canvas-editor/#9-스티커-메모-붙이기와-주제별-요약)
+- [온라인 공유·권한·암호·투표](https://canvas-mind-docs.vercel.app/guides/08-online-sharing/)
+- [웹훅 알림·전송 이력](https://canvas-mind-docs.vercel.app/guides/13-webhook-notifications/#5-외부-서비스로-웹훅-알림-보내기)
 - [프레임 노트·발표자 보기·청중 화면](https://canvas-mind-docs.vercel.app/guides/10-frame-presentation/)
 - [파일·HTML·PowerPoint·Mermaid 내보내기](https://canvas-mind-docs.vercel.app/guides/21-file-library-export/)
 - [데스크톱 AI·CLI 연결](https://canvas-mind-docs.vercel.app/guides/18-desktop-ai-cli/)
